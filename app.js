@@ -696,7 +696,7 @@ const Peak=(()=>{const BN={l:[[-.07,.085],[-.14,.125],[-.235,.25],[-.34,.31],[-.
   const far='<path d="M-300 262L-120 236L0 262L64 226L112 244L186 190L238 222L300 176L372 224L440 190L536 230L620 188L700 226L792 178L884 220L976 176L1062 218L1130 186L1200 214L1290 190L1500 236V460H-300Z" fill="var(--far)"/><path d="M-300 292L-226 262L-150 290L-74 258L0 296L80 268L150 292L232 246L310 288L380 262L470 300V400H-300Z" fill="var(--far2)"/>';
   /* E 지금 점수, z 글씨 배율 */
   const all=(E,z=1)=>{const Y=v=>356-(v-4)*69;let o=far;const V=k=>E[k]==null?null:half(E[k]);
-    for(const k of ['L','W','R','S']){const [x,w,sd]=AT[k],v=V(k);o+=one(k,x,w,sd,Y(GOAL[k]),382,v==null?Y(4.1):v<GOAL[k]?Y(v):-1)}
+    for(const k of ['L','W','R','S']){const [x,w,sd]=AT[k],v=V(k);o+=one(k,x,w,sd,Y(GOAL[k]),382,v==null?420:v<GOAL[k]?Y(v):-1)}
     o+='<path d="M-300 340C-200 332 -100 346 0 338S220 342 340 334S560 322 690 336S940 324 1050 334S1240 330 1500 336V480H-300Z" fill="var(--bg)"/><g fill="var(--tree)">'+[[590,338,34],[614,343,46],[638,342,28],[798,340,38],[820,344,26],[986,340,30],[1006,344,42],[398,342,38],[418,346,26]].map(a=>tree(...a)).join('')+'</g>';
     for(const k of SK4){const x=AT[k][0],y=Y(GOAL[k]),v=V(k),top=v!=null&&v>=GOAL[k];
       for(let t=4.5;t<GOAL[k]-.01;t+=.5)if(v==null?t>4.5:Math.abs(t-v)>.26)o+=v!=null&&t<v?`<circle cx="${x}" cy="${n1(Y(t))}" r="4.500" fill="#fff" opacity=".55"/>`:`<circle cx="${x}" cy="${n1(Y(t))}" r="5" fill="var(--sn1)" stroke="var(--${k})" stroke-width="3"/>`;
