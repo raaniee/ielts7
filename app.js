@@ -23,7 +23,7 @@ const wc=s=>(String(s).trim().match(/[^\s]+/g)||[]).filter(w=>/[A-Za-z0-9]/.test
 const mmss=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const day=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 /* 어디서 열렸나. SITE: 클로드 밖의 홈페이지. APP: 클로드 앱이나 카카오톡 같은 다른 앱 안의 창. 앱 안에서는 마이크가 막힌다 */
-const UA=navigator.userAgent,SITE=!self.claude?.use,APP=!/Electron/.test(UA)&&(/; wv\)|Claude|KAKAOTALK|NAVER\(inapp|Instagram|FBA[NV]|\bLine\//i.test(UA)||(/iPhone|iPad|iPod/.test(UA)&&!/Safari\//.test(UA)));
+const UA=navigator.userAgent,SITE=!self.claude?.use,APP=!/Electron/.test(UA)&&(/; wv\)|Claude(?!-Agent)|KAKAOTALK|NAVER\(inapp|Instagram|FBA[NV]|\bLine\//i.test(UA)||(/iPhone|iPad|iPod/.test(UA)&&!/Safari\//.test(UA)));
 let toastT;function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>t.hidden=true,Math.max(3200,m.length*85))}
 function ask(title,msg,btns){return new Promise(ok=>{
   const d=h('div',{id:'dlg',role:'dialog','aria-modal':'true','aria-label':title},h('div',null,h('h2',null,title),msg&&h('p',null,msg),
