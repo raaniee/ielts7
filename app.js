@@ -1,6 +1,6 @@
 'use strict';
-self.QV='?4a59aceb';
-self.AV={"dict":"969b51d6","p1_01":"55981fd2","p1_02":"7c9caa49","p1_03":"7ec8ba5c","p1_04":"82079c6f","p1_05":"1465e461","p1_06":"c9b19dcd","p1_07":"15c9c136","p1_08":"0620c7c5","p1_09":"afea7417","p1_10":"f6bbad96","p1_11":"f1b575fe","p1_12":"b5492a55","p1_13":"4af8bd9f","p1_14":"587040db","p1_15":"3f041bf5","p1_16":"8946f1bc","p1_17":"3df3c29b","p1_18":"4ddc537d","p1_19":"d233f94f","p1_20":"42af6e3a","p2_1":"6f54ead3","p2_2":"4cfc1927","p2_3":"ec2320ef","p2_4":"8e593e55","p2_5":"a89bfc00","p2_6":"b6c595fb","p2_7":"0c276849","p2_8":"0659bc4a","p3_1":"b3f25883","p3_2":"953aa3b3","p3_3":"9b84bc99","p3_4":"4ded3cc6","p3_5":"8706bbcb","p3_6":"720519e9","pr_ae":"8bbe7d11","pr_ch":"e3deab11","pr_ee":"1d319e84","pr_end":"0138a63c","pr_fp":"e789710f","pr_ln":"66102f56","pr_rl":"3c155bc7","pr_st":"630a4159","pr_th":"277b7d49","pr_vb":"13988f50","pr_wk":"371bfc68","pr_z":"eee9d0e9","px0":"99b40f4b","px1":"ea85057c","px2":"0bfc18fb","px3":"cd0741f4","px4":"5daa9a83","px5":"4e0ad57c","px6":"efd26de9","px7":"87ca7b02","px8":"f014245f","pxf":"16f4a79a","s_t1":"835bbec0","s_t2":"6da671ad","s_t3":"c7fb0021","s_t4":"05b462df","sa_t1":"c51de147","sa_t2":"c2a059f1","sa_t3":"a5dab569","sa_t4":"03ed275a","spell":"5152197f","t1p1":"02eca1d9","t1p2":"56ba4e2a","t1p3":"48efbd75","t1p4":"da502e2a","t2p1":"9c1ba691","t2p2":"f7bb8469","t2p3":"54ef3cbd","t2p4":"5f63f3f0","t3p1":"f6a4e82c","t3p2":"97856277","t3p3":"aab8199e","t3p4":"403c9d43","t4p1":"be20a495","t4p2":"a2c64bcc","t4p3":"8df7137f","t4p4":"ea3704ba","tr1":"9ad7de4d","tr2":"dfe967c2","tr3":"8aa6e723"};
+self.QV='?228b65dc';
+self.AV={"dict":"969b51d6","fd1":"f3dfb7c8","fd2":"2774e896","fd3":"6a3f24c7","fd4":"675e6b20","fd5":"3fae5778","fd6":"6384aed9","fd7":"f4195ea0","fd8":"676e707f","p1_01":"55981fd2","p1_02":"7c9caa49","p1_03":"7ec8ba5c","p1_04":"82079c6f","p1_05":"1465e461","p1_06":"c9b19dcd","p1_07":"15c9c136","p1_08":"0620c7c5","p1_09":"afea7417","p1_10":"f6bbad96","p1_11":"f1b575fe","p1_12":"b5492a55","p1_13":"4af8bd9f","p1_14":"587040db","p1_15":"3f041bf5","p1_16":"8946f1bc","p1_17":"3df3c29b","p1_18":"4ddc537d","p1_19":"d233f94f","p1_20":"42af6e3a","p2_1":"6f54ead3","p2_2":"4cfc1927","p2_3":"ec2320ef","p2_4":"8e593e55","p2_5":"a89bfc00","p2_6":"b6c595fb","p2_7":"0c276849","p2_8":"0659bc4a","p3_1":"b3f25883","p3_2":"953aa3b3","p3_3":"9b84bc99","p3_4":"4ded3cc6","p3_5":"8706bbcb","p3_6":"720519e9","pr_ae":"8bbe7d11","pr_ch":"e3deab11","pr_ee":"1d319e84","pr_end":"0138a63c","pr_fp":"e789710f","pr_ln":"66102f56","pr_rl":"3c155bc7","pr_st":"630a4159","pr_th":"277b7d49","pr_vb":"13988f50","pr_wk":"371bfc68","pr_z":"eee9d0e9","px0":"99b40f4b","px1":"ea85057c","px2":"0bfc18fb","px3":"cd0741f4","px4":"5daa9a83","px5":"4e0ad57c","px6":"efd26de9","px7":"87ca7b02","px8":"f014245f","pxf":"16f4a79a","s_t1":"835bbec0","s_t2":"6da671ad","s_t3":"c7fb0021","s_t4":"05b462df","sa_t1":"c51de147","sa_t2":"c2a059f1","sa_t3":"a5dab569","sa_t4":"03ed275a","spell":"5152197f","t1p1":"02eca1d9","t1p2":"56ba4e2a","t1p3":"48efbd75","t1p4":"da502e2a","t2p1":"9c1ba691","t2p2":"f7bb8469","t2p3":"54ef3cbd","t2p4":"5f63f3f0","t3p1":"f6a4e82c","t3p2":"97856277","t3p3":"aab8199e","t3p4":"403c9d43","t4p1":"be20a495","t4p2":"a2c64bcc","t4p3":"8df7137f","t4p4":"ea3704ba","tr1":"9ad7de4d","tr2":"dfe967c2","tr3":"8aa6e723"};
 /* 공통 도구: 화면 만들기, 저장(기기 + 계정), 음원, AI 첨삭, 점수 환산 */
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 function h(t,p,...c){
@@ -24,6 +24,8 @@ const wc=s=>(String(s).trim().match(/[^\s]+/g)||[]).filter(w=>/[A-Za-z0-9]/.test
 const mmss=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
 const day=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 /* 어디서 열렸나. SITE: 클로드 밖의 홈페이지. APP: 클로드 앱이나 카카오톡 같은 다른 앱 안의 창. 앱 안에서는 마이크가 막힌다 */
+/* 한 걸음 판(one.html)에서 열렸나 */
+const ONE=document.documentElement.hasAttribute('data-one');
 const UA=navigator.userAgent,SITE=!self.claude?.use,APP=!/Electron/.test(UA)&&(/; wv\)|Claude(?!-Agent)|KAKAOTALK|NAVER\(inapp|Instagram|FBA[NV]|\bLine\//i.test(UA)||(/iPhone|iPad|iPod/.test(UA)&&!/Safari\//.test(UA)));
 let toastT;function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>t.hidden=true,Math.max(3200,m.length*85))}
 function ask(title,msg,btns){return new Promise(ok=>{
@@ -38,7 +40,9 @@ const Store={m:{},col:null,ready:false,dirty:new Set,lo:true,ro:false,st:'wait',
   get(k,d){const x=this.m[k];return x?x[0]:d},
   set(k,v){this.m[k]=[v,Date.now()];this.dirty.add(k);this.flush()},
   keys(p){return Object.keys(this.m).filter(k=>k.startsWith(p)&&this.m[k][0]!=null)},
-  local(){const a=this.lo;try{localStorage.setItem('ig7',JSON.stringify(this.m));this.lo=true}catch(e){this.lo=false}if(a!==this.lo)this.see()},
+  /* 두 창을 함께 열어 두어도 서로의 기록을 지우지 않게, 쓰기 전에 더 늦은 것을 받아들인다 */
+  meld(t){let ch=false;try{const n=JSON.parse(t||'{}');for(const k in n){const l=this.m[k];if(Array.isArray(n[k])&&(!l||l[1]<n[k][1])){this.m[k]=n[k];ch=true}}}catch(e){}return ch},
+  local(){const a=this.lo;try{if(SITE)this.meld(localStorage.getItem('ig7'));localStorage.setItem('ig7',JSON.stringify(this.m));this.lo=true}catch(e){this.lo=false}if(a!==this.lo)this.see()},
   flush(){clearTimeout(this.t);this.t=setTimeout(()=>{this.local();this.push()},500)},
   /* 저장이 되는지 바뀌면 화면 맨 위의 알림도 바뀐다 */
   see(){const st=SITE?(this.lo?'home':'none'):this.col&&!this.ro&&!(this.gap>1e4)?'acct':this.st==='wait'&&!this.late?'wait':this.lo?'dev':'none';if(st!==this.st){this.st=st;dispatchEvent(new Event('who'))}},
@@ -65,6 +69,7 @@ const Store={m:{},col:null,ready:false,dirty:new Set,lo:true,ro:false,st:'wait',
 /* 말하거나 읽는 동안 화면이 꺼지면 받아쓰기도 끊긴다. 막힌 화면이 많아 기기 점검에서 설정도 함께 알려 준다 */
 const Awake={l:null,n:0,async get(){try{if(!this.l||this.l.released)this.l=await navigator.wakeLock.request('screen');return true}catch(e){this.l=null;return false}},on(){this.n++;this.get()},off(){this.n=Math.max(0,this.n-1);if(!this.n){try{this.l?.release?.()?.catch?.(()=>{})}catch(e){}this.l=null}}};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Awake.n)Awake.get()});
+addEventListener('storage',e=>{if(e.key==='ig7'&&e.newValue&&Store.meld(e.newValue))Store.onchange?.()});
 Store.load();addEventListener('pagehide',()=>Store.local());document.addEventListener('visibilitychange',()=>{if(document.hidden)Store.local()});
 
 /* 자료 */
@@ -263,7 +268,7 @@ class Exam{
       r.ok={};r.ty={};for(let n=1;n<=40;n++){const g=I[n];let o=g.kind==='gap'?right(this.ans[n],K[n].a,g.inst):K[n].a.includes(this.ans[n]);
         if(g.kind==='multi'&&o){const m=n===g.range[0]?null:this.ans[g.range[0]];if(m===this.ans[n])o=false}r.ok[n]=o?1:0;c+=o?1:0;const y=r.ty[g.kind]??=[0,0];y[1]++;y[0]+=r.ok[n]}
       r.raw=c;r.b=band(s,c)}
-    Store.set(id,r);Store.set('run.'+this.id,null);this.close();if(auto)toast('시간이 끝나 자동으로 제출했습니다.');if(this.o.chain?.length)return this.next();if(this.o.chain){toMock();toast('세 과목을 마쳤습니다. 쓰기는 아래 목록에서 첨삭받기를 눌러 주세요.');return}location.hash='#result-'+at}
+    Store.set(id,r);Store.set('run.'+this.id,null);this.close();if(auto)toast('시간이 끝나 자동으로 제출했습니다.');if(this.o.chain?.length)return this.next();if(this.o.chain){toMock();toast(ONE?'세 과목을 마쳤습니다.':'세 과목을 마쳤습니다. 쓰기는 아래 목록에서 첨삭받기를 눌러 주세요.');return}location.hash='#result-'+at}
   /* 세 과목 이어 보기: 쉬는 시간 없이 다음 과목으로 */
   next(){const [s,...rest]=this.o.chain,nm={R:'읽기',W:'쓰기'}[s];let k=20;const go=()=>{clearInterval(iv);d.remove();new Exam(this.T,s,{chain:rest}).open()},b=h('button',{class:'btn p '+s,onclick:go},`${nm} 시작 (${k})`),d=h('div',{id:'dlg',role:'dialog','aria-modal':'true'},h('div',null,h('h2',null,`이어서 ${nm}입니다`),h('p',null,'답은 저장했습니다. 결과는 세 과목이 끝난 뒤에 봅니다. 어깨를 한 번 풀고 시작하세요.'),brief(s),h('div',{class:'bar'},b,h('button',{class:'btn s',onclick(){clearInterval(iv);d.remove();toMock()}},'여기서 그만하기')))),iv=setInterval(()=>{if(!d.isConnected)return clearInterval(iv);if(--k<=0)return go();b.textContent=`${nm} 시작 (${k})`},1000);document.body.append(d)}
 }
@@ -726,7 +731,7 @@ const Land=(()=>{const T7=['r1','r2','r3','r4','s1','s2','s3'],F3=['f1','f2','f3
   /* 해와 달: 새벽에는 왼쪽, 저녁에는 봉우리 사이, 밤에는 오른쪽 위 */
   const orb={w:'<circle cx="798" cy="192" r="36" fill="var(--su)" opacity="var(--so)"/><circle cx="386" cy="196" r="30" fill="var(--su)" opacity="var(--sw)"/><g opacity="var(--mo)"><circle cx="1012" cy="64" r="22" fill="#f4f1de"/><path d="M1004 56a4.500 4.500 0 1 0 .1 0ZM1018 70a6 6 0 1 0 .1 0ZM1021 52a2.700 2.700 0 1 0 .1 0Z" fill="#d9d6c3"/></g>',p:'<circle cx="358" cy="196" r="40" fill="var(--su)" opacity="var(--so)"/><circle cx="232" cy="176" r="28" fill="var(--su)" opacity="var(--sw)"/><g opacity="var(--mo)"><circle cx="326" cy="34" r="25" fill="#f4f1de"/><path d="M317 25a5 5 0 1 0 .1 0ZM333 41a7 7 0 1 0 .1 0ZM336 20a3 3 0 1 0 .1 0Z" fill="#d9d6c3"/></g>'};
   /* 넓은 풍경 한 장. up은 가까운 물가를 끌어올리는 만큼 */
-  const back=(k,up=0)=>{need(k);const d=SCN[k];return`${sky}${star}${orb[k]}<use href="#c${k}"/><use href="#f${k}"/><use href="#m${k}"/><use href="#t${k}"/><path d="M-400 360H1900V800H-400Z" fill="var(--w1)"/><g clip-path="inset(0)"><use href="#m${k}" class="rf" transform="matrix(1 0 0 -.42 0 511.200)"/></g><path d="M-400 360H1900V365H-400Z" fill="var(--t2)" opacity=".55"/><use href="#w${k}"/><g transform="translate(0 ${-up})"><path d="${d.s}" fill="var(--g)"/>${hut(...d.hut)}<use href="#b${k}"/></g>`};
+  const back=(k,up=0,nohut)=>{need(k);const d=SCN[k];return`${sky}${star}${orb[k]}<use href="#c${k}"/><use href="#f${k}"/><use href="#m${k}"/><use href="#t${k}"/><path d="M-400 360H1900V800H-400Z" fill="var(--w1)"/><g clip-path="inset(0)"><use href="#m${k}" class="rf" transform="matrix(1 0 0 -.42 0 511.200)"/></g><path d="M-400 360H1900V365H-400Z" fill="var(--t2)" opacity=".55"/><use href="#w${k}"/><g transform="translate(0 ${-up})"><path d="${d.s}" fill="var(--g)"/>${nohut?'':hut(...d.hut)}<use href="#b${k}"/></g>`};
   /* 길에서 점수 v의 자리 */
   const at=(k,i,v)=>{const l=SCN[k].r[i].l,y=372-70*(Math.max(4.5,v)-4);for(let j=1;j<l.length;j++)if(l[j][1]<=y){const a=l[j-1],b=l[j],t=(a[1]-y)/((a[1]-b[1])||1);return[n1(a[0]+(b[0]-a[0])*t),n1(y)]}return l.at(-1)};
   const way=(k,i,a,b)=>{const l=SCN[k].r[i].l,A=at(k,i,a),B=at(k,i,b);return[A,...l.filter(p=>p[1]<A[1]-1&&p[1]>B[1]+1),B]};
@@ -1456,6 +1461,8 @@ const RU=(()=>{const L=[],r=(p,f,w,t,o)=>L.push({re:new RegExp(p,o||'gi'),f,w,t}
   r(`${AUX}\\b(it) (have|don['’]t|make|take(?! place)|need(?! not)|seem|depend|mean|give|help|go)\\b`,(m,a,b,i,t)=>pastAt(i,t)?[a+' '+(/^don/.test(b)?"didn't":PT[b.toLowerCase()]||b),PAST]:a+' '+(/^don/.test(b)?"doesn't":b==='have'?'has':b==='go'?'goes':b+'s'),'it 뒤의 현재 동사에는 s가 붙습니다.','agr');
   r("\\b(they|we) (is|was|has|does|goes|wants|likes|makes)\\b(?!,)",(m,a,b)=>a+' '+({is:'are',was:'were',has:'have',does:'do',goes:'go',wants:'want',likes:'like',makes:'make'})[b.toLowerCase()],'they, we 뒤에는 여럿일 때의 동사를 씁니다.','agr');
   r("(?<=^|[.!?]\\s+|, |because |so |that |and |but )((?:(?:many|most|some|young|old|older|other|these|those) )?people) (is|was|has|does|goes|wants|thinks|likes|needs)\\b",(m,a,b)=>a+' '+({is:'are',was:'were',has:'have',does:'do',goes:'go',wants:'want',thinks:'think',likes:'like',needs:'need'})[b.toLowerCase()],'people은 여러 사람입니다.','agr');
+  /* The people next door plays ~ 처럼 여럿인 주어와 동사 사이가 벌어진 것 */
+  r("(?<=^|[.!?]\\s+|, |because |so |that |but |when |if )((?:(?:the|these|those|many|most|some|young|old|other|my|our) )?(?:young |old |other )?(?:people|children|students|parents|neighbours|neighbors|workers|employees|friends|customers|visitors|teachers|residents|tenants|tourists)(?: (?:there|here|next door|upstairs|downstairs|around (?:me|us)|in (?:my|our|this|that|the) \\w+))?) (plays|makes|goes|comes|takes|gets|gives|uses|lives|works|wants|needs|likes|thinks|says|knows|feels|finds|spends|stays|talks|walks|visits|buys|eats|drinks|drives|travels|studies|learns|helps|keeps|leaves|looks|moves|pays|prefers|reads|speaks|starts|stops|tries|enjoys|seems|becomes|believes|cares|causes|complains|shouts|sings|bothers|disturbs)\\b(?! (?:is|are|was|were|and|of)\\b)",(m,a,b)=>a+' '+(/ies$/.test(b)?b.slice(0,-3)+'y':/(?:goes|does)$/.test(b)?b.slice(0,-2):b.slice(0,-1)),'주어가 여럿이면 동사에 s가 붙지 않습니다.','agr');
   r(`\\b(${P}|those) who (is|was|has|does|lives|works|goes|wants|likes|makes|needs|doesn['’]t)\\b`,(m,a,b)=>a+' who '+(/^doesn/.test(b)?"don't":({is:'are',was:'were',has:'have',does:'do'})[b]||VBS[b]||b),'who 앞이 여럿이면 뒤의 동사도 여럿에 맞춥니다.','agr');
   r("\\b(person|man|woman|friend|someone|anyone|everyone|child|student|teacher|worker) who (have|are|were|do|live|work|go|want|like|make|need|don['’]t)\\b",(m,a,b)=>a+' who '+(/^don/.test(b)?"doesn't":({have:'has',are:'is',were:'was',do:'does',go:'goes'})[b]||b+'s'),'who 앞이 한 사람이면 뒤의 동사에 s가 붙습니다.','agr');
   r("(?<!\\b(?:does|did|do|make|makes|made|let|lets|help|helps|see|can|could|will|would|should|must|may|might|doesn't|didn't|how) )\\b(everyone|everybody|someone|somebody|nobody|no one|everything) (have|are|were|do|don['’]t|go|want|need|think)\\b",(m,a,b)=>a+' '+(/^don/.test(b)?"doesn't":({have:'has',are:'is',were:'was',do:'does',go:'goes'})[b]||b+'s'),'everyone, someone은 하나로 셉니다.','agr');
@@ -2307,7 +2314,8 @@ function siteBox(re){const st=h('p',{class:'sub'},'확인하는 중입니다.'),
     h('p',null,B('공부한 기록은 **이 기기에만** 있습니다. **일주일에 한 번은** 파일로 따로 저장하세요.'),bk?h('span',{class:'sub'},`  마지막 저장 ${new Date(bk).getMonth()+1}월 ${new Date(bk).getDate()}일`):null),kp,
     h('div',{class:'bar'},h('button',{class:'btn s',onclick(){Site.back();re()}},'기록 파일로 저장'),h('button',{class:'btn s',onclick:()=>Site.send()},'카톡이나 드라이브로 보내기'),h('button',{class:'btn s',onclick:()=>Site.load(re)},'기록 파일 열기'),Site.kept?null:h('button',{class:'btn s',async onclick(){const x=await Site.keep();toast(x?'기록을 지우지 않게 해 두었습니다.':'크롬이 아직 허락하지 않았습니다. 며칠 쓰거나 홈 화면에 설치한 뒤 다시 눌러 주세요.');pk()}},'기록 지키기')))}
 
-{
+/* 한 걸음 판에서는 이 길잡이 대신 one/ 폴더의 것을 쓴다 */
+if(!ONE){
 const V=$('#v'),TESTS=['t1','t2','t3','t4'];
 const VIEWS={today:viewToday,home:b=>viewHome(b,()=>{location.hash='#today'}),book:viewBook,mock:viewMock,write:viewWrite,speak:viewSpeak,words:viewWords,check:viewCheck,now:b=>viewNow(b,nowM)};let nowM=10;
 /* #write-let-L1 처럼 특정 연습을 바로 연다 */
